@@ -1,0 +1,14 @@
+{
+  "timeout": "5s",
+  "max_concurrency": 4,
+  "max_response_bytes": 1048576,
+  "routes": [
+    {
+      "path": "/api/ranking",
+      "resources": [
+        {"name": "ranks", "url": "/ranks"},
+        {"name": "rating", "url": "/rankings/rating"}
+      ]
+    }
+  ]
+}
